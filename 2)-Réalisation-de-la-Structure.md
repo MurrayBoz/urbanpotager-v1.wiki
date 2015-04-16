@@ -10,6 +10,8 @@ Si vous souhaitez utiliser un autre bac (plus grand, plus large, plus haut) ou u
 ###Téléchargement des fichiers DXF
 Les fichiers sont disponibles en téléchargement ici : [MicroEdition_v3_Structure_files.zip](http://www.urbanpotager.com/wp-content/uploads/2015/01/MicroEdition_v3_Structure_files.zip)
 
+Vous pouvez également les trouver [sur github](https://github.com/UrbanaPlant/urbanpotager/tree/master/object/UrbanPotager%20-%20MicroEdition%20-%20v3/Structure).
+
 ![Structure](http://doc.faclab.org/wp-content/uploads/2015/01/1-Structure-01-300x234.png)
 
 ###Découpe des 5 panneaux de MDF à la découpe laser
