@@ -1,4 +1,6 @@
-This project is documented in several languages. Here are the available documentation:
+![](https://github.com/UrbanaPlant/urbanpotager/blob/master/app/UrbanPotager/app/src/main/res/drawable-xhdpi/img_logo.png)
+
+**This project is documented in several languages. Here are the available documentation:**
 
 * English
 	* [License](https://github.com/UrbanaPlant/urbanpotager/wiki/6\)-License-CC-BY-NC-SA-4.0)
