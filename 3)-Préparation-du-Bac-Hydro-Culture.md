@@ -15,6 +15,8 @@ Vous trouverez plus d’information sur ce type de culture sur le site [Hydropon
 
 Les fichiers sont disponibles en téléchargement ici : [Bac_Hydro_Pots_files.zip](http://www.urbanpotager.com/wp-content/uploads/2015/01/Bac_Hydro_Pots_files1.zip)
 
+Vous pouvez également les télécharger [sur github](https://github.com/UrbanaPlant/urbanpotager/tree/master/object/UrbanPotager%20-%20MicroEdition%20-%20v3/Water%20tank).
+
 ###Découpe des trous et des passages de câbles
 Pour la découpe, nous avons utilisé la découpeuse laser Laserscript 6840 du FacLab avec les paramètres suivants pour le couvercle du bac :
 
