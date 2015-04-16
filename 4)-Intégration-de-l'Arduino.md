@@ -24,10 +24,14 @@ Afin de représenter au mieux le schéma de notre projet Arduino, j’ai utilis�
 
 Les fichiers sont disponibles en téléchargement ici : [MicroEdition_v3-Fritzing.zip](http://www.urbanpotager.com/wp-content/uploads/2015/01/MicroEdition_v3-Fritzing.zip)
 
+Ils sont également disponible [sur github](https://github.com/UrbanaPlant/urbanpotager/tree/master/object/UrbanPotager%20-%20MicroEdition%20-%20v3/Arduino/Elec).
+
 ###Téléversement du code Arduino
 Dans un premier temps, récupérer la dernière version du code source pour l’Arduino, disponible en téléchargement ici : [MicroEdition_v3-Arduino.zip](http://www.urbanpotager.com/wp-content/uploads/2015/01/MicroEdition_v3-Arduino.zip)
 
 Téléchargez et installez les librairies nécessaires au bon fonctionnement du programme Arduino dans le répertoire `librairies` de votre Arduino IDE : [MicroEdition_v3-Arduino-Lib.zip](http://www.urbanpotager.com/wp-content/uploads/2015/02/MicroEdition_v3-Arduino-Lib.zip)
+
+Les [librairies](https://github.com/UrbanaPlant/urbanpotager/tree/master/object/UrbanPotager%20-%20MicroEdition%20-%20v3/Arduino/libraries) et le [code](https://github.com/UrbanaPlant/urbanpotager/tree/master/object/UrbanPotager%20-%20MicroEdition%20-%20v3/Arduino/UrbanPotager) se trouvent également sur github.
 
 Lancez votre Arduino IDE sur votre ordinateur, puis sélectionnez `Arduino UNO` comme type de carte, puis le bon port de communication (en général, `tty.usbserial-XXXXXX` sur un Mac et `COM X` sur PC). Ensuite, ouvrez le fichier `MicroEdition_v3.ino`
 
