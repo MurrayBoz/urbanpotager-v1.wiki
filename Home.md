@@ -1,4 +1,4 @@
-![](https://github.com/UrbanaPlant/urbanpotager/blob/master/app/UrbanPotager/app/src/main/res/drawable-xhdpi/img_logo.png)
+![](https://github.com/UrbanaPlant/urbanpotager/blob/master/applications/UrbanPotagerAndroid/app/src/main/res/drawable-xhdpi/img_logo.png)
 
 **This project is documented in several languages. Here are the available documentation:**
 
